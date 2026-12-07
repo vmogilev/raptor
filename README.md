@@ -2,7 +2,7 @@
 
 This is an example of [AWS GoLang Lambda](https://docs.aws.amazon.com/sdk-for-go/api/service/lambda/) function that receives an [AWS S3 Event](https://docs.aws.amazon.com/AmazonS3/latest/dev/NotificationHowTo.html) and integrates with [AWS XRAY](https://aws.amazon.com/xray/).  
 
-For a full explanation you can visit my blog post: [http://www.hashjoin.com/t/aws-golang-lambda-s3-xray-terraform.html](http://www.hashjoin.com/t/aws-golang-lambda-s3-xray-terraform.html)
+For a full explanation, and the changes needed to deploy it today (Lambda retired the `go1.x` runtime), see: [https://hashjoin.com/kb/aws/golang-lambda-s3-xray-terraform/](https://hashjoin.com/kb/aws/golang-lambda-s3-xray-terraform/)
 
 The Lambda function and it's IAM Policies and Permissions are fully provisioned by [Terraform](https://www.terraform.io/) module (see `deploy/terraform/modules/lambda/` dir).  And terraform `init` and `apply` phases are in turn managed by the `Makefile`:
 

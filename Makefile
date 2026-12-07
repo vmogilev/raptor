@@ -20,7 +20,7 @@ deploy/testing: ## Deploy zip'ed archive to AWS testing account
 	export AWS_PROFILE=$(TEST_PROFILE); cd $(DTEST_DIR) && terraform init && terraform apply
 
 deploy/production: deploy/testing test/integration ## Deploy zip'ed archive to AWS production account
-	export AWS_PROFILE=$(TEST_PROFILE); cd $(DPROD_DIR) && terraform init && terraform apply
+	export AWS_PROFILE=$(PROD_PROFILE); cd $(DPROD_DIR) && terraform init && terraform apply
 
 clean: clean/linux ## Remove all build artifacts
 
